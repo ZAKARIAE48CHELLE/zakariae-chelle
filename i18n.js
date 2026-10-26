@@ -120,7 +120,7 @@ window.I18N = {
     "hero.status": "Ouvert aux stages et projets IA / data",
     "hero.loc": "Tanger, Maroc",
     "hero.role": "Étudiant ingénieur en Data & Intelligence Artificielle",
-    "hero.lead": "Je conçois des plateformes intelligentes — LLM locaux affinés, RAG et systèmes multi-agents — ainsi que les pipelines de données, API et tableaux de bord qui les rendent utilisables.",
+    "hero.lead": "Je conçois des plateformes intelligentes — LLM locaux affinés, RAG et systèmes multi-agents — ainsi que les pipelines de données, API et tableaux de bord qui les rendent utilisables.\nÀ la recherche d’un stage pour 2027",
     "about.title": "L'IA pratique, <em>construite de bout en bout.</em>",
     "about.p1": "Je suis étudiant ingénieur en Data & IA à l'EMSI Tanger. Je travaille sur toutes les couches d'un produit intelligent : le modèle, les données, l'API, la supervision et l'interface que les gens utilisent vraiment.",
     "about.p2": "Mes travaux récents portent sur les LLM locaux, le RAG, les architectures multi-agents, les jumeaux numériques et les applications respectueuses de la vie privée — dont une plateforme de jumeaux numériques conçue et développée pendant mon stage chez Smart Automation Technologies."
@@ -245,7 +245,7 @@ window.I18N = {
     "hero.status": "Abierto a prácticas y proyectos de IA / datos",
     "hero.loc": "Tánger, Marruecos",
     "hero.role": "Estudiante de Ingeniería de Datos e Inteligencia Artificial",
-    "hero.lead": "Creo plataformas inteligentes —LLM locales ajustados, RAG y sistemas multiagente— junto con los pipelines de datos, las API y los paneles que las hacen utilizables.",
+    "hero.lead": "Creo plataformas inteligentes —LLM locales ajustados, RAG y sistemas multiagente— junto con los pipelines de datos, las API y los paneles que las hacen utilizables.\nEn busca de prácticas para 2027",
     "about.title": "IA práctica, <em>construida de principio a fin.</em>",
     "about.p1": "Soy estudiante de Ingeniería de Datos e IA en EMSI Tánger. Trabajo en todas las capas de un producto inteligente: el modelo, los datos, la API, la monitorización y la interfaz con la que la gente interactúa.",
     "about.p2": "Mi trabajo reciente se centra en LLM locales, RAG, arquitecturas multiagente, gemelos digitales y aplicaciones que protegen la privacidad, incluida una plataforma de gemelos digitales que diseñé y desarrollé durante mis prácticas en Smart Automation Technologies."
@@ -370,7 +370,7 @@ window.I18N = {
     "hero.status": "متاح لفرص التدريب ومشاريع الذكاء الاصطناعي والبيانات",
     "hero.loc": "طنجة، المغرب",
     "hero.role": "طالب هندسة البيانات والذكاء الاصطناعي",
-    "hero.lead": "أبني منصات ذكية — نماذج لغوية محلية مُدرَّبة، وRAG، وأنظمة متعددة الوكلاء — إضافةً إلى خطوط البيانات وواجهات البرمجة ولوحات المعلومات التي تجعلها قابلة للاستخدام.",
+    "hero.lead": "أبني منصات ذكية — نماذج لغوية محلية مُدرَّبة، وRAG، وأنظمة متعددة الوكلاء — إضافةً إلى خطوط البيانات وواجهات البرمجة ولوحات المعلومات التي تجعلها قابلة للاستخدام.\nأبحث عن فرصة تدريب لعام 2027",
     "about.title": "ذكاء اصطناعي عملي، <em>يُبنى من الألف إلى الياء.</em>",
     "about.p1": "أنا طالب هندسة البيانات والذكاء الاصطناعي في EMSI طنجة. أعمل على جميع طبقات المنتج الذكي: النموذج، والبيانات، وواجهة البرمجة، والمراقبة، والواجهة التي يتعامل معها المستخدم.",
     "about.p2": "يتركّز عملي مؤخراً على نماذج اللغة المحلية وRAG والبنى متعددة الوكلاء والتوائم الرقمية والتطبيقات التي تحمي الخصوصية، ومنها منصة توائم رقمية صمّمتها وطوّرتها خلال تدريبي في Smart Automation Technologies."
