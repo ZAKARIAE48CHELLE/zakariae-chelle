@@ -11,22 +11,47 @@ window.SITE = {
   },
   "projects": {
     "localops": {
-      "github": "",
+      "github": "https://github.com/ZAKARIAE48CHELLE/LocalOps-AI-Privacy-Preserving-SLM-for-Production-Incident-Triage-and-Root-Cause-Analysis",
       "demo": "",
       "report": ""
     },
     "digitaltwin": {
-      "github": "",
+      "github": "https://github.com/ZAKARIAE48CHELLE/Digital-Twin-Client-Classification",
       "demo": "",
       "report": ""
     },
     "auramarket": {
-      "github": "",
+      "github": "https://github.com/ZAKARIAE48CHELLE/PFA",
       "demo": "",
       "report": ""
     },
     "autonomous-ai-browser-agent-local-llm-an": {
       "github": "",
+      "demo": "",
+      "report": ""
+    },
+    "automl": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/AUTOML",
+      "demo": "",
+      "report": ""
+    },
+    "roadvision": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/RoadVision-AI",
+      "demo": "",
+      "report": ""
+    },
+    "reqmind": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/reqmind-ai",
+      "demo": "",
+      "report": ""
+    },
+    "stageradar": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/stage-radar",
+      "demo": "",
+      "report": ""
+    },
+    "docuscan": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/DocuSCAN",
       "demo": "",
       "report": ""
     },
@@ -41,7 +66,7 @@ window.SITE = {
       "report": ""
     },
     "bank": {
-      "github": "",
+      "github": "https://github.com/ZAKARIAE48CHELLE/bank-transaction-simulator",
       "demo": "",
       "report": ""
     }
