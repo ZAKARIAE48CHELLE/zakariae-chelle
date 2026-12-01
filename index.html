@@ -139,7 +139,7 @@
     </dl>
   </div>
   <div class="stats rv">
-    <div><strong data-count="12">12</strong><span data-i18n="stat.projects">Projects</span></div>
+    <div><strong data-count="13">13</strong><span data-i18n="stat.projects">Projects</span></div>
     <div><strong data-count="3">3</strong><span data-i18n="stat.roles">Professional roles</span></div>
     <div><strong data-count="4" data-suffix="+">4+</strong><span data-i18n="stat.years">Years in computer science</span></div>
   </div>
@@ -153,98 +153,10 @@
     <p class="sec-sub" data-i18n="work.sub">Three systems, each with an AI core and the engineering built around it.</p>
   </header>
 
-  <!-- 01 LocalOps AI -->
-  <article class="project spot rv" id="localops">
-    <div class="p-copy">
-      <div class="p-meta"><span class="num mono">01</span><span class="chip" data-i18n="proj.localops.cat">AI / LLMOps</span></div>
-      <h3>LocalOps AI</h3>
-      <p class="p-sub" data-i18n="proj.localops.sub">Privacy-preserving incident triage &amp; root cause analysis</p>
-      <p class="p-desc" data-i18n="proj.localops.desc">A local incident triage and root cause analysis system built on a small language model fine-tuned with QLoRA. It adds severity calibration, RAG over operational runbooks, FastAPI services, Prometheus monitoring, Docker deployment and a web dashboard.</p>
-      <dl class="rows">
-        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.localops.problem">Help operators classify incidents and understand likely root causes, without sending data to a third party.</dd></div>
-        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.localops.core">Fine-tuned SLM (QLoRA) with severity calibration, grounded by RAG over runbooks.</dd></div>
-        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.localops.system">FastAPI services, Prometheus monitoring, a web dashboard and Docker deployment.</dd></div>
-        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.localops.value">Local, privacy-preserving intelligence for operational support.</dd></div>
-      </dl>
-      <ul class="tags"><li>SLM</li><li>QLoRA</li><li>RAG</li><li>FastAPI</li><li>Prometheus</li><li>Docker</li></ul>
-      <div class="p-links" data-links="localops"></div>
-    </div>
-    <figure class="p-fig">
-      <div class="diagram" data-diagram="localops" aria-hidden="true"></div>
-      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
-    </figure>
-  </article>
-
-  <!-- 02 Digital Twin Client Classification -->
-  <article class="project spot rv flip" id="digitaltwin">
-    <div class="p-copy">
-      <div class="p-meta"><span class="num mono">02</span><span class="chip" data-i18n="proj.digitaltwin.cat">Data science / Business AI</span><span class="chip chip-solid" data-i18n="proj.digitaltwin.status">Internship project</span></div>
-      <h3>Digital Twin Client Classification</h3>
-      <p class="p-sub" data-i18n="proj.digitaltwin.sub">Dynamic classification of prospects &amp; clients</p>
-      <p class="p-desc" data-i18n="proj.digitaltwin.desc">An AI platform that classifies prospects and customers dynamically using digital twins. It combines AHP-weighted RFM-ES scoring, CLV, churn and conversion models, segmentation and personas, and A/B simulation — on PostgreSQL and Streamlit, supervised by LangGraph agents and a governed local LLM with human validation.</p>
-      <dl class="rows">
-        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.digitaltwin.problem">Give businesses a living view of who their prospects and customers are, and how each is likely to behave.</dd></div>
-        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.digitaltwin.core">RFM-ES/AHP scoring, CLV, churn and conversion models, dynamic personas, and a governed local LLM.</dd></div>
-        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.digitaltwin.system">PostgreSQL data layer, Streamlit interface, LangGraph multi-agent supervision with human validation.</dd></div>
-        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.digitaltwin.value">Actionable segmentation for marketing and customer intelligence.</dd></div>
-      </dl>
-      <ul class="tags"><li>Digital Twins</li><li>RFM-ES / AHP</li><li>CLV</li><li>Churn</li><li>PostgreSQL</li><li>Streamlit</li><li>LangGraph</li><li>Local LLM</li></ul>
-      <div class="p-links" data-links="digitaltwin"></div>
-    </div>
-    <figure class="p-fig">
-      <div class="diagram" data-diagram="digitaltwin" aria-hidden="true"></div>
-      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
-    </figure>
-  </article>
-
-  <!-- 03 AuraMarket -->
-  <article class="project spot rv" id="auramarket">
-    <div class="p-copy">
-      <div class="p-meta"><span class="num mono">03</span><span class="chip" data-i18n="proj.auramarket.cat">Multi-agent systems</span></div>
-      <h3>AuraMarket</h3>
-      <p class="p-sub" data-i18n="proj.auramarket.sub">Intelligent marketplace with a multi-agent system</p>
-      <p class="p-desc" data-i18n="proj.auramarket.desc">An intelligent marketplace platform with smart product search, user assistance, automated negotiation, dynamic offers and security monitoring. Specialised agents collaborate on buyer-side negotiation, seller counter-offers, offer generation and suspicious-activity detection.</p>
-      <dl class="rows">
-        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.auramarket.problem">Make marketplace interactions smarter and safer through automated assistance and negotiation.</dd></div>
-        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.auramarket.core">Specialised agents for buyer negotiation, seller counter-offers, offer generation and suspicious-activity detection.</dd></div>
-        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.auramarket.system">Architecture design, product data processing, intelligent service integration, feature development and functional testing.</dd></div>
-        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.auramarket.value">Smarter marketplace interactions and safer transactions.</dd></div>
-      </dl>
-      <ul class="tags"><li>Multi-agent</li><li>Smart search</li><li>Negotiation</li><li>Offer generation</li><li>Security monitoring</li></ul>
-      <div class="p-links" data-links="auramarket"></div>
-    </div>
-    <figure class="p-fig">
-      <div class="diagram" data-diagram="auramarket" aria-hidden="true"></div>
-      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
-    </figure>
-  </article>
-
-  <!-- 04 Autonomous AI Browser -->
-  <article class="project spot rv flip" id="autonomous-ai-browser-agent-local-llm-an">
-    <div class="p-copy">
-      <div class="p-meta"><span class="num mono">04</span><span class="chip" data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.cat">Computer Vision</span><span class="chip chip-solid" data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.status">In Development</span></div>
-      <h3>Autonomous AI Browser</h3>
-      <p class="p-sub" data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.sub">Local AI-Powered Web Automation Agent</p>
-      <p class="p-desc" data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.desc">Example Workflow — LinkedIn Automation: The user instructs the agent to search for AI-related posts on LinkedIn and interact with relevant content. The agent navigates the platform, analyzes page elements using DOM and visual understanding, identifies relevant posts, performs authorized actions such as liking posts, and monitors execution results while adapting to interface changes.</p>
-      <dl class="rows">
-        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.problem">Traditional browser automation relies on rigid scripts that often fail when website layouts change. Dynamic interfaces and complex workflows make autonomous web interaction challenging.</dd></div>
-        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.core">An AI agent combining LLM reasoning, DOM analysis, and vision to execute and adapt browser actions.</dd></div>
-        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.system">Python-based system integrating Ollama, Qwen, Playwright, and browser-use.</dd></div>
-        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.value">Enables flexible, privacy-focused web automation without relying on rigid scripts.</dd></div>
-      </dl>
-      <ul class="tags"><li>Python</li><li>Playwright</li><li>browser-use</li><li>Ollama</li><li>Qwen</li><li>Llama</li><li>Vision-Language Models</li><li>LLM Agents</li><li>Browser Automation</li><li>DOM Analysis</li><li>Computer Vision</li></ul>
-      <div class="p-links" data-links="autonomous-ai-browser-agent-local-llm-an"></div>
-    </div>
-    <figure class="p-fig">
-      <div class="diagram" data-diagram="autonomous-ai-browser-agent-local-llm-an" aria-hidden="true"></div>
-      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
-    </figure>
-  </article>
-
-  <!-- 05 AutoML &amp; Deep Learning Platform -->
+  <!-- 01 AutoML &amp; Deep Learning Platform -->
   <article class="project spot rv" id="automl">
     <div class="p-copy">
-      <div class="p-meta"><span class="num mono">05</span><span class="chip" data-i18n="proj.automl.cat">AutoML &amp; MLOps</span></div>
+      <div class="p-meta"><span class="num mono">01</span><span class="chip" data-i18n="proj.automl.cat">AutoML &amp; MLOps</span></div>
       <h3>AutoML &amp; Deep Learning Platform</h3>
       <p class="p-sub" data-i18n="proj.automl.sub">Human-in-the-loop LLM-assisted AutoML &amp; visual workflow studio</p>
       <p class="p-desc" data-i18n="proj.automl.desc">An end-to-end AutoML and Deep Learning lifecycle platform combining 4 core modules: Data (E1), Training (E2), LLM Assistant (E3), and Visual Studio (E4). It unifies automated EDA, model training, human-in-the-loop guidance, and containerized FastAPI microservices.</p>
@@ -263,10 +175,32 @@
     </figure>
   </article>
 
-  <!-- 06 RoadVision AI -->
-  <article class="project spot rv flip" id="roadvision">
+  <!-- 02 ReqMind AI -->
+  <article class="project spot rv flip" id="reqmind">
     <div class="p-copy">
-      <div class="p-meta"><span class="num mono">06</span><span class="chip" data-i18n="proj.roadvision.cat">Computer Vision</span></div>
+      <div class="p-meta"><span class="num mono">02</span><span class="chip" data-i18n="proj.reqmind.cat">NLP &amp; GenAI</span></div>
+      <h3>ReqMind AI</h3>
+      <p class="p-sub" data-i18n="proj.reqmind.sub">Multi-model software requirements analyzer &amp; IEEE 830 quality workbench</p>
+      <p class="p-desc" data-i18n="proj.reqmind.desc">An intelligent requirements engineering workbench combining multi-model FR/NFR classification (DeBERTa-v3-small at 96.7% accuracy, calibrated SVM, TF-IDF LinearSVC), IEEE 830 ambiguity detection, semantic duplicate ranking (all-MiniLM-L6-v2) with negation/SLA guards, and traceable exports.</p>
+      <dl class="rows">
+        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.reqmind.problem">Eliminate ambiguity, duplication, and manual triage bottlenecks in large software requirements specifications.</dd></div>
+        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.reqmind.core">DeBERTa-v3-small &amp; calibrated SVM classification, IEEE 830 ambiguity highlighting, and MiniLM duplicate ranking.</dd></div>
+        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.reqmind.system">8-tab Streamlit HITL workbench with negation/SLA guards and JSON/CSV/Markdown/ReportLab PDF export.</dd></div>
+        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.reqmind.value">Turns raw specifications into audited, conflict-free, and exportable engineering artifacts.</dd></div>
+      </dl>
+      <ul class="tags"><li>DeBERTa-v3</li><li>NLP</li><li>IEEE 830</li><li>SentenceTransformers</li><li>Streamlit</li><li>SVM</li></ul>
+      <div class="p-links" data-links="reqmind"></div>
+    </div>
+    <figure class="p-fig">
+      <div class="diagram" data-diagram="reqmind" aria-hidden="true"></div>
+      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
+    </figure>
+  </article>
+
+  <!-- 03 RoadVision AI -->
+  <article class="project spot rv" id="roadvision">
+    <div class="p-copy">
+      <div class="p-meta"><span class="num mono">03</span><span class="chip" data-i18n="proj.roadvision.cat">Computer Vision</span></div>
       <h3>RoadVision AI</h3>
       <p class="p-sub" data-i18n="proj.roadvision.sub">Intelligent road damage detection &amp; benchmarking (YOLO vs RT-DETR)</p>
       <p class="p-desc" data-i18n="proj.roadvision.desc">A computer vision system for automated road damage detection and mapping on the RDD2022 benchmark (cracks, potholes). It benchmarks CNN/anchor-free YOLO against real-time Transformer RT-DETR across COCO evaluation, latency profiling, and image/video inference.</p>
@@ -285,24 +219,90 @@
     </figure>
   </article>
 
-  <!-- 07 ReqMind AI -->
-  <article class="project spot rv" id="reqmind">
+  <!-- 04 LocalOps AI -->
+  <article class="project spot rv flip" id="localops">
     <div class="p-copy">
-      <div class="p-meta"><span class="num mono">07</span><span class="chip" data-i18n="proj.reqmind.cat">NLP &amp; GenAI</span></div>
-      <h3>ReqMind AI</h3>
-      <p class="p-sub" data-i18n="proj.reqmind.sub">Multi-model software requirements analyzer &amp; IEEE 830 quality workbench</p>
-      <p class="p-desc" data-i18n="proj.reqmind.desc">An intelligent requirements engineering workbench combining multi-model FR/NFR classification (DeBERTa-v3-small at 96.7% accuracy, calibrated SVM, TF-IDF LinearSVC), IEEE 830 ambiguity detection, semantic duplicate ranking (all-MiniLM-L6-v2) with negation/SLA guards, and traceable exports.</p>
+      <div class="p-meta"><span class="num mono">04</span><span class="chip" data-i18n="proj.localops.cat">AI / LLMOps</span></div>
+      <h3>LocalOps AI</h3>
+      <p class="p-sub" data-i18n="proj.localops.sub">Privacy-preserving incident triage &amp; root cause analysis</p>
+      <p class="p-desc" data-i18n="proj.localops.desc">A local incident triage and root cause analysis system built on a small language model fine-tuned with QLoRA. It adds severity calibration, RAG over operational runbooks, FastAPI services, Prometheus monitoring, Docker deployment and a web dashboard.</p>
       <dl class="rows">
-        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.reqmind.problem">Eliminate ambiguity, duplication, and manual triage bottlenecks in large software requirements specifications.</dd></div>
-        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.reqmind.core">DeBERTa-v3-small &amp; calibrated SVM classification, IEEE 830 ambiguity highlighting, and MiniLM duplicate ranking.</dd></div>
-        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.reqmind.system">8-tab Streamlit HITL workbench with negation/SLA guards and JSON/CSV/Markdown/ReportLab PDF export.</dd></div>
-        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.reqmind.value">Turns raw specifications into audited, conflict-free, and exportable engineering artifacts.</dd></div>
+        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.localops.problem">Help operators classify incidents and understand likely root causes, without sending data to a third party.</dd></div>
+        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.localops.core">Fine-tuned SLM (QLoRA) with severity calibration, grounded by RAG over runbooks.</dd></div>
+        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.localops.system">FastAPI services, Prometheus monitoring, a web dashboard and Docker deployment.</dd></div>
+        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.localops.value">Local, privacy-preserving intelligence for operational support.</dd></div>
       </dl>
-      <ul class="tags"><li>DeBERTa-v3</li><li>NLP</li><li>IEEE 830</li><li>SentenceTransformers</li><li>Streamlit</li><li>SVM</li></ul>
-      <div class="p-links" data-links="reqmind"></div>
+      <ul class="tags"><li>SLM</li><li>QLoRA</li><li>RAG</li><li>FastAPI</li><li>Prometheus</li><li>Docker</li></ul>
+      <div class="p-links" data-links="localops"></div>
     </div>
     <figure class="p-fig">
-      <div class="diagram" data-diagram="reqmind" aria-hidden="true"></div>
+      <div class="diagram" data-diagram="localops" aria-hidden="true"></div>
+      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
+    </figure>
+  </article>
+
+  <!-- 05 Digital Twin Client Classification -->
+  <article class="project spot rv" id="digitaltwin">
+    <div class="p-copy">
+      <div class="p-meta"><span class="num mono">05</span><span class="chip" data-i18n="proj.digitaltwin.cat">Data science / Business AI</span><span class="chip chip-solid" data-i18n="proj.digitaltwin.status">Internship project</span></div>
+      <h3>Digital Twin Client Classification</h3>
+      <p class="p-sub" data-i18n="proj.digitaltwin.sub">Dynamic classification of prospects &amp; clients</p>
+      <p class="p-desc" data-i18n="proj.digitaltwin.desc">An AI platform that classifies prospects and customers dynamically using digital twins. It combines AHP-weighted RFM-ES scoring, CLV, churn and conversion models, segmentation and personas, and A/B simulation — on PostgreSQL and Streamlit, supervised by LangGraph agents and a governed local LLM with human validation.</p>
+      <dl class="rows">
+        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.digitaltwin.problem">Give businesses a living view of who their prospects and customers are, and how each is likely to behave.</dd></div>
+        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.digitaltwin.core">RFM-ES/AHP scoring, CLV, churn and conversion models, dynamic personas, and a governed local LLM.</dd></div>
+        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.digitaltwin.system">PostgreSQL data layer, Streamlit interface, LangGraph multi-agent supervision with human validation.</dd></div>
+        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.digitaltwin.value">Actionable segmentation for marketing and customer intelligence.</dd></div>
+      </dl>
+      <ul class="tags"><li>Digital Twins</li><li>RFM-ES / AHP</li><li>CLV</li><li>Churn</li><li>PostgreSQL</li><li>Streamlit</li><li>LangGraph</li><li>Local LLM</li></ul>
+      <div class="p-links" data-links="digitaltwin"></div>
+    </div>
+    <figure class="p-fig">
+      <div class="diagram" data-diagram="digitaltwin" aria-hidden="true"></div>
+      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
+    </figure>
+  </article>
+
+  <!-- 06 AuraMarket -->
+  <article class="project spot rv flip" id="auramarket">
+    <div class="p-copy">
+      <div class="p-meta"><span class="num mono">06</span><span class="chip" data-i18n="proj.auramarket.cat">Multi-agent systems</span></div>
+      <h3>AuraMarket</h3>
+      <p class="p-sub" data-i18n="proj.auramarket.sub">Intelligent marketplace with a multi-agent system</p>
+      <p class="p-desc" data-i18n="proj.auramarket.desc">An intelligent marketplace platform with smart product search, user assistance, automated negotiation, dynamic offers and security monitoring. Specialised agents collaborate on buyer-side negotiation, seller counter-offers, offer generation and suspicious-activity detection.</p>
+      <dl class="rows">
+        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.auramarket.problem">Make marketplace interactions smarter and safer through automated assistance and negotiation.</dd></div>
+        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.auramarket.core">Specialised agents for buyer negotiation, seller counter-offers, offer generation and suspicious-activity detection.</dd></div>
+        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.auramarket.system">Architecture design, product data processing, intelligent service integration, feature development and functional testing.</dd></div>
+        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.auramarket.value">Smarter marketplace interactions and safer transactions.</dd></div>
+      </dl>
+      <ul class="tags"><li>Multi-agent</li><li>Smart search</li><li>Negotiation</li><li>Offer generation</li><li>Security monitoring</li></ul>
+      <div class="p-links" data-links="auramarket"></div>
+    </div>
+    <figure class="p-fig">
+      <div class="diagram" data-diagram="auramarket" aria-hidden="true"></div>
+      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
+    </figure>
+  </article>
+
+  <!-- 07 Autonomous AI Browser -->
+  <article class="project spot rv" id="autonomous-ai-browser-agent-local-llm-an">
+    <div class="p-copy">
+      <div class="p-meta"><span class="num mono">07</span><span class="chip" data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.cat">Computer Vision</span><span class="chip chip-solid" data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.status">In Development</span></div>
+      <h3>Autonomous AI Browser</h3>
+      <p class="p-sub" data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.sub">Local AI-Powered Web Automation Agent</p>
+      <p class="p-desc" data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.desc">Example Workflow — LinkedIn Automation: The user instructs the agent to search for AI-related posts on LinkedIn and interact with relevant content. The agent navigates the platform, analyzes page elements using DOM and visual understanding, identifies relevant posts, performs authorized actions such as liking posts, and monitors execution results while adapting to interface changes.</p>
+      <dl class="rows">
+        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.problem">Traditional browser automation relies on rigid scripts that often fail when website layouts change. Dynamic interfaces and complex workflows make autonomous web interaction challenging.</dd></div>
+        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.core">An AI agent combining LLM reasoning, DOM analysis, and vision to execute and adapt browser actions.</dd></div>
+        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.system">Python-based system integrating Ollama, Qwen, Playwright, and browser-use.</dd></div>
+        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.autonomous-ai-browser-agent-local-llm-an.value">Enables flexible, privacy-focused web automation without relying on rigid scripts.</dd></div>
+      </dl>
+      <ul class="tags"><li>Python</li><li>Playwright</li><li>browser-use</li><li>Ollama</li><li>Qwen</li><li>Llama</li><li>Vision-Language Models</li><li>LLM Agents</li><li>Browser Automation</li><li>DOM Analysis</li><li>Computer Vision</li></ul>
+      <div class="p-links" data-links="autonomous-ai-browser-agent-local-llm-an"></div>
+    </div>
+    <figure class="p-fig">
+      <div class="diagram" data-diagram="autonomous-ai-browser-agent-local-llm-an" aria-hidden="true"></div>
       <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
     </figure>
   </article>
@@ -344,6 +344,13 @@
       <p data-i18n="proj.bank.desc">A Java desktop application simulating bank operations: account management, deposits, withdrawals and transaction history, with a focus on object-oriented design and concurrency handling.</p>
       <ul class="tags"><li>Java</li><li>OOP</li><li>Concurrency</li><li>Desktop</li></ul>
       <div class="p-links" data-links="bank"></div>
+    </article>
+    <article class="card spot rv" id="quotamonitor">
+      <div class="card-top"><span class="ico"><svg class="i"><use href="#i-cpu"/></svg></span><span class="chip" data-i18n="proj.quotamonitor.cat">Developer Tools / AI</span></div>
+      <h4 data-i18n="proj.quotamonitor.title">Quota Monitor</h4>
+      <p data-i18n="proj.quotamonitor.desc">Local desktop &amp; web dashboard for monitoring remaining AI coding quotas across Claude Code, Antigravity IDE, and Antigravity Cockpit (multi-account). Ships as a standalone 144 KB Windows .exe (with system tray alerts and 24h usage charts) plus a zero-dependency Python 3 version for Linux.</p>
+      <ul class="tags"><li>PowerShell</li><li>C#</li><li>.NET</li><li>Python</li><li>JavaScript</li><li>HTML/CSS</li><li>SQLite</li><li>Protobuf</li></ul>
+      <div class="p-links" data-links="quotamonitor"></div>
     </article>
   </div>
 </section>

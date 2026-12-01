@@ -10,6 +10,21 @@ window.SITE = {
     "fr": "resources/CV/CHELLE_ZAKARIAE_FR.pdf"
   },
   "projects": {
+    "automl": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/AUTOML",
+      "demo": "",
+      "report": ""
+    },
+    "reqmind": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/reqmind-ai",
+      "demo": "",
+      "report": ""
+    },
+    "roadvision": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/RoadVision-AI",
+      "demo": "",
+      "report": ""
+    },
     "localops": {
       "github": "https://github.com/ZAKARIAE48CHELLE/LocalOps-AI-Privacy-Preserving-SLM-for-Production-Incident-Triage-and-Root-Cause-Analysis",
       "demo": "",
@@ -27,21 +42,6 @@ window.SITE = {
     },
     "autonomous-ai-browser-agent-local-llm-an": {
       "github": "",
-      "demo": "",
-      "report": ""
-    },
-    "automl": {
-      "github": "https://github.com/ZAKARIAE48CHELLE/AUTOML",
-      "demo": "",
-      "report": ""
-    },
-    "roadvision": {
-      "github": "https://github.com/ZAKARIAE48CHELLE/RoadVision-AI",
-      "demo": "",
-      "report": ""
-    },
-    "reqmind": {
-      "github": "https://github.com/ZAKARIAE48CHELLE/reqmind-ai",
       "demo": "",
       "report": ""
     },
@@ -67,6 +67,11 @@ window.SITE = {
     },
     "bank": {
       "github": "https://github.com/ZAKARIAE48CHELLE/bank-transaction-simulator",
+      "demo": "",
+      "report": ""
+    },
+    "quotamonitor": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/QuotaMonitor",
       "demo": "",
       "report": ""
     }
