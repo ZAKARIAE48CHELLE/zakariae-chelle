@@ -45,6 +45,11 @@ window.SITE = {
       "demo": "",
       "report": ""
     },
+    "quotamonitor": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/QuotaMonitor",
+      "demo": "",
+      "report": ""
+    },
     "stageradar": {
       "github": "https://github.com/ZAKARIAE48CHELLE/stage-radar",
       "demo": "",
@@ -67,11 +72,6 @@ window.SITE = {
     },
     "bank": {
       "github": "https://github.com/ZAKARIAE48CHELLE/bank-transaction-simulator",
-      "demo": "",
-      "report": ""
-    },
-    "quotamonitor": {
-      "github": "https://github.com/ZAKARIAE48CHELLE/QuotaMonitor",
       "demo": "",
       "report": ""
     }
