@@ -50,6 +50,11 @@ window.SITE = {
       "demo": "",
       "report": ""
     },
+    "frauddetection": {
+      "github": "https://github.com/zaidharboul25/Systeme_detection_fraude_bancaire_temps-reel",
+      "demo": "",
+      "report": ""
+    },
     "quotamonitor": {
       "github": "https://github.com/ZAKARIAE48CHELLE/QuotaMonitor",
       "demo": "",

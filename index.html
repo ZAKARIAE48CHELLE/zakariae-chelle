@@ -139,7 +139,7 @@
     </dl>
   </div>
   <div class="stats rv">
-    <div><strong data-count="14">14</strong><span data-i18n="stat.projects">Projects</span></div>
+    <div><strong data-count="15">15</strong><span data-i18n="stat.projects">Projects</span></div>
     <div><strong data-count="3">3</strong><span data-i18n="stat.roles">Professional roles</span></div>
     <div><strong data-count="4" data-suffix="+">4+</strong><span data-i18n="stat.years">Years in computer science</span></div>
   </div>
@@ -325,6 +325,28 @@
     </div>
     <figure class="p-fig">
       <div class="diagram" data-diagram="sentimentai" aria-hidden="true"></div>
+      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
+    </figure>
+  </article>
+
+  <!-- 09 Real-Time Fraud Detection -->
+  <article class="project spot rv" id="frauddetection">
+    <div class="p-copy">
+      <div class="p-meta"><span class="num mono">09</span><span class="chip" data-i18n="proj.frauddetection.cat">Big Data / Machine learning</span><span class="chip chip-solid" data-i18n="proj.frauddetection.status">Team project</span></div>
+      <h3>Real-Time Fraud Detection</h3>
+      <p class="p-sub" data-i18n="proj.frauddetection.sub">Streaming big data pipeline for bank transactions</p>
+      <p class="p-desc" data-i18n="proj.frauddetection.desc">A big data platform that scores bank transactions as they arrive and raises fraud alerts within seconds. Kafka and Spark Structured Streaming handle the live path with HBase client profiles, while Pig, MapReduce and Hive run the batch layer on HDFS. A dashboard shows live alerts, client history and model results.</p>
+      <dl class="rows">
+        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.frauddetection.problem">Spot suspicious bank transactions within seconds, while keeping the full history for analysis.</dd></div>
+        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.frauddetection.core">Spark MLlib Random Forest and XGBoost on client behaviour features (XGBoost: 0.93 F1 on held-out simulated Kaggle data).</dd></div>
+        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.frauddetection.system">Kafka, Spark, HBase, HDFS, Pig, MapReduce and Hive on Docker, with a FastAPI backend and a Streamlit dashboard.</dd></div>
+        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.frauddetection.value">In test runs, 95% of alerts arrived in under 3.4 seconds.</dd></div>
+      </dl>
+      <ul class="tags"><li>Kafka</li><li>Spark Streaming</li><li>HBase</li><li>Hadoop</li><li>Hive</li><li>Pig</li><li>XGBoost</li><li>FastAPI</li><li>Streamlit</li><li>Docker</li></ul>
+      <div class="p-links" data-links="frauddetection"></div>
+    </div>
+    <figure class="p-fig">
+      <div class="diagram" data-diagram="frauddetection" aria-hidden="true"></div>
       <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
     </figure>
   </article>
