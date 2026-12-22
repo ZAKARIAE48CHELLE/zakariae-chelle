@@ -45,6 +45,11 @@ window.SITE = {
       "demo": "",
       "report": ""
     },
+    "sentimentai": {
+      "github": "https://github.com/ZAKARIAE48CHELLE/sentimentAI",
+      "demo": "",
+      "report": ""
+    },
     "quotamonitor": {
       "github": "https://github.com/ZAKARIAE48CHELLE/QuotaMonitor",
       "demo": "",

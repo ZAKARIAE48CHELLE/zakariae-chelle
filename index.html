@@ -139,7 +139,7 @@
     </dl>
   </div>
   <div class="stats rv">
-    <div><strong data-count="13">13</strong><span data-i18n="stat.projects">Projects</span></div>
+    <div><strong data-count="14">14</strong><span data-i18n="stat.projects">Projects</span></div>
     <div><strong data-count="3">3</strong><span data-i18n="stat.roles">Professional roles</span></div>
     <div><strong data-count="4" data-suffix="+">4+</strong><span data-i18n="stat.years">Years in computer science</span></div>
   </div>
@@ -303,6 +303,28 @@
     </div>
     <figure class="p-fig">
       <div class="diagram" data-diagram="autonomous-ai-browser-agent-local-llm-an" aria-hidden="true"></div>
+      <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
+    </figure>
+  </article>
+
+  <!-- 08 SentimentAI -->
+  <article class="project spot rv flip" id="sentimentai">
+    <div class="p-copy">
+      <div class="p-meta"><span class="num mono">08</span><span class="chip" data-i18n="proj.sentimentai.cat">NLP / MLOps</span></div>
+      <h3>SentimentAI</h3>
+      <p class="p-sub" data-i18n="proj.sentimentai.sub">Multilingual customer review classification</p>
+      <p class="p-desc" data-i18n="proj.sentimentai.desc">A web platform that classifies customer reviews in English, French and Darija/Arabic as positive, neutral or negative, with a confidence score. It compares TF-IDF models with a fine-tuned XLM-RoBERTa, and offers CSV import, statistics, role-based history and a digital twin for what-if simulations.</p>
+      <dl class="rows">
+        <div><dt data-i18n="lbl.problem">Problem</dt><dd data-i18n="proj.sentimentai.problem">Turn large volumes of multilingual customer reviews into a clear view of satisfaction.</dd></div>
+        <div><dt data-i18n="lbl.core">AI core</dt><dd data-i18n="proj.sentimentai.core">Calibrated LinearSVC, logistic regression and fine-tuned XLM-RoBERTa (0.86 macro F1 on 84k test reviews).</dd></div>
+        <div><dt data-i18n="lbl.system">System</dt><dd data-i18n="proj.sentimentai.system">FastAPI, React and PostgreSQL on Docker Compose, with DVC and MLflow for data and experiment versioning.</dd></div>
+        <div><dt data-i18n="lbl.value">Value</dt><dd data-i18n="proj.sentimentai.value">Follow customer sentiment by period, source and product, and simulate how it could change.</dd></div>
+      </dl>
+      <ul class="tags"><li>NLP</li><li>XLM-RoBERTa</li><li>scikit-learn</li><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>MLflow</li><li>DVC</li><li>Docker</li></ul>
+      <div class="p-links" data-links="sentimentai"></div>
+    </div>
+    <figure class="p-fig">
+      <div class="diagram" data-diagram="sentimentai" aria-hidden="true"></div>
       <figcaption><ul class="legend"><li class="k-ai" data-i18n="leg.ai">AI core</li><li class="k-data" data-i18n="leg.data">Data</li><li class="k-svc" data-i18n="leg.svc">Service</li><li class="k-watch" data-i18n="leg.watch">Monitoring</li></ul><span data-i18n="diag.note">Simplified architecture, for illustration.</span></figcaption>
     </figure>
   </article>
